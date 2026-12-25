@@ -1,0 +1,16 @@
+[package]
+name = "pumpkin-viaversion"
+version = "0.2.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "ViaVersion-style protocol translation for Pumpkin: admit Java clients down to 1.21.11 (protocol 774) on a 26.4.1 (779) server"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+pumpkin-plugin-api = { git = "https://github.com/Pumpkin-MC/Pumpkin", rev = "731287dd6026db5f6c08bdb7b02aa05897bc4307" }
+tracing = "0.1"
+
+[profile.release]
+opt-level = "s"
