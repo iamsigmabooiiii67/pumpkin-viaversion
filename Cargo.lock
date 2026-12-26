@@ -196,8 +196,8 @@ dependencies = [
 
 [[package]]
 name = "pumpkin-plugin-api"
-version = "0.3.0+26.4.1-26.70"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin?rev=731287dd6026db5f6c08bdb7b02aa05897bc4307#731287dd6026db5f6c08bdb7b02aa05897bc4307"
+version = "0.3.1+26.4.1-26.70"
+source = "git+https://github.com/Pumpkin-MC/Pumpkin?rev=07c5eb107981e8d8128d55bffa96ed9d1b480b6d#07c5eb107981e8d8128d55bffa96ed9d1b480b6d"
 dependencies = [
  "postcard",
  "serde_json",
@@ -208,7 +208,7 @@ dependencies = [
 
 [[package]]
 name = "pumpkin-viaversion"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "pumpkin-plugin-api",
  "tracing",
